@@ -7,10 +7,9 @@ license = "MIT"
 readme = "readme.md"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<3.15"
+python = "^3.14"
 # AerospikeService forwards container_create_kwargs, added to Yellowbox in 0.8.6.
 yellowbox = ">=0.8.6"
-# Same floor as Yellowbox's aerospike extra. Current client (19.3.0) supports CPython 3.10-3.14 only.
 aerospike = ">=10.0.1"
 
 [tool.poetry.group.dev.dependencies]
@@ -56,10 +55,14 @@ raises-require-match-for = []
     "B011", # assert false
 ]
 
-[tool.ruff.lint.pyupgrade]
-# Preserve types, even if a file imports `from __future__ import annotations`.
-keep-runtime-typing = true
-
 [tool.coverage.report]
 precision = 2
 exclude_lines = ["pragma: no cover", "raise NotImplementedError", "raise NotImplemented", "if TYPE_CHECKING:", "@overload"]
+
+[tool.mypy]
+ignore_missing_imports = true
+strict_optional = false
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
