@@ -10,11 +10,8 @@ readme = "readme.md"
 python = "^3.14"
 # AerospikeService forwards container_create_kwargs, added to Yellowbox in 0.8.6.
 yellowbox = ">=0.8.6"
-aerospike = [
-    { version = ">=10.0.1", python = "<3.15" },
-    # the first version with Python 3.15 wheels
-    { version = ">=20.0.0", python = ">=3.15" },
-]
+aerospike = ">10.0.1"
+
 
 [tool.poetry.group.dev.dependencies]
 ruff = ">=0.0.267"
