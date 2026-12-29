@@ -1152,4 +1152,4 @@ websocket = ["simple_websocket_server"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14"
-content-hash = "92bf7867d60b603b342aea3c706995893704fa2786e1ed59a11839b466dc66e6"
+content-hash = "060b9dd1f15dff2a32ba3842b741a319e9c546dfc9915202d0226286a2a660d8"

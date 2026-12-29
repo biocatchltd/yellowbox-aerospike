@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "yellowbox-aerospike"
-version = "0.2.0"
+version = "0.1.0"
 description = "Yellowbox service that runs Aerospike for black-box tests"
 authors = ["biocatch ltd"]
 license = "MIT"
@@ -11,7 +11,6 @@ python = "^3.14"
 # AerospikeService forwards container_create_kwargs, added to Yellowbox in 0.8.6.
 yellowbox = ">=0.8.6"
 aerospike = ">10.0.1"
-
 
 [tool.poetry.group.dev.dependencies]
 ruff = ">=0.0.267"
