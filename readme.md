@@ -8,7 +8,7 @@ Yellowbox service that runs Aerospike in Docker for black-box tests. Derived fro
 pip install yellowbox-aerospike
 ```
 
-Python 3.14 or later is required. The Aerospike Python client has no prebuilt wheels for Python 3.15 yet. Docker is required to run the service.
+Python 3.14 or later is required. On Python 3.15, version 20.0.0 or later of the Aerospike Python client is required. Docker is required to run the service.
 
 ## Usage
 
