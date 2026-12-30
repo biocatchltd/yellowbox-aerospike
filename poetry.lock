@@ -2,38 +2,43 @@
 
 [[package]]
 name = "aerospike"
-version = "19.3.0"
+version = "20.0.0"
 description = "Aerospike Client Library for Python"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "aerospike-19.3.0-cp310-cp310-macosx_14_0_arm64.whl", hash = "sha256:cb4af20ab1f78e6ffb8d310091d65c7b8e1849185389bfc66cc20eeaecba590d"},
-    {file = "aerospike-19.3.0-cp310-cp310-macosx_14_0_x86_64.whl", hash = "sha256:affe6e04e103f3daa7f265692be25d4fae8cd91283b17a59e7ce728927725bb9"},
-    {file = "aerospike-19.3.0-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:56106a56bf4d8b7dc151a61852ee9a810c30a827f48607e513ddcafd8f5d2c58"},
-    {file = "aerospike-19.3.0-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:cb504bb5ff410965c5f27bbfd53f67434dbf4cc2666a739c4528e23d5df1de07"},
-    {file = "aerospike-19.3.0-cp310-cp310-win_amd64.whl", hash = "sha256:14698a309a19558780f4dadc3495d9c5d956554007f3404833e24c6d56621e69"},
-    {file = "aerospike-19.3.0-cp311-cp311-macosx_14_0_arm64.whl", hash = "sha256:3f8bfdb0f0e4ba3b533a6db401fecd1021b1b645ddb6cb0722298a322462e8f7"},
-    {file = "aerospike-19.3.0-cp311-cp311-macosx_14_0_x86_64.whl", hash = "sha256:dda218580e9f3986fdf7f38a7d48c4da16ad20b75df1b5977724283adb295437"},
-    {file = "aerospike-19.3.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:115887e94af30f09bbb943bbd40b70b0094965d1be42aa098487a739e8968232"},
-    {file = "aerospike-19.3.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:8fd8dec1a1d46bfe4ce5a7ab504d9b8b385732dc2c823bc3ae31824f983b7666"},
-    {file = "aerospike-19.3.0-cp311-cp311-win_amd64.whl", hash = "sha256:07a98008faaec985d3f46bfb72ce7a3925da470bbfd83f085633dbcda23458fb"},
-    {file = "aerospike-19.3.0-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:f076bd29fa070cd6b8d3ef64512c1a57034bf1f79ba0eb9a13f2c8deab8460c8"},
-    {file = "aerospike-19.3.0-cp312-cp312-macosx_14_0_x86_64.whl", hash = "sha256:310e18ebc3352ee2b65322f62ad9735d6667776b391ebb4049f19c832de43aaa"},
-    {file = "aerospike-19.3.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:6b47c5e3ad6d9beb8124250905765c6b6f77c05300f9193bb8cf123c4522b595"},
-    {file = "aerospike-19.3.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:d307028fba2920acfe0d0a238dcf9e2d8f71fd6c15ac4633a7f9422687f47413"},
-    {file = "aerospike-19.3.0-cp312-cp312-win_amd64.whl", hash = "sha256:c6318c845d5e64bf7febabba3d67f59c6ead7a5eee006ba72d4e6a7101df6e6b"},
-    {file = "aerospike-19.3.0-cp313-cp313-macosx_14_0_arm64.whl", hash = "sha256:926e52f9bf4a5629a116431787ebaf189daf10d62e91cd844c7fd2c837f3470b"},
-    {file = "aerospike-19.3.0-cp313-cp313-macosx_14_0_x86_64.whl", hash = "sha256:81e05860465404693b33b80b784b3c58695bf6ed55ea856e0b272167910502b2"},
-    {file = "aerospike-19.3.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:23da14f18f033b02c01e86b10a67e593ea9db1b0fdbd765897e06edbea4e52a3"},
-    {file = "aerospike-19.3.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:ec46b2f56ef281a17207979d9c8ace94fa8033e7b1b43899738e7635a568b51a"},
-    {file = "aerospike-19.3.0-cp313-cp313-win_amd64.whl", hash = "sha256:08bd56b15fcaf987a564c495b2a8a606ddf6446e96e3badc1cbd408c0f349b48"},
-    {file = "aerospike-19.3.0-cp314-cp314-macosx_14_0_arm64.whl", hash = "sha256:72f37678798a403a6c562d6e20987b83eb44116a4537e972b772b0f2e8995b58"},
-    {file = "aerospike-19.3.0-cp314-cp314-macosx_14_0_x86_64.whl", hash = "sha256:7ab78a199795ba7a7a182a6f7f5270efd956bc3c8e8479342e60b7ba595681bf"},
-    {file = "aerospike-19.3.0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:42a298a87543d226e52749ee6ed2ae7ed3e4ad460c24aa62b1e3e6f33aea27f3"},
-    {file = "aerospike-19.3.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:cf72b7b8a12e137c73f7b31dbb823d71c8eaaa63ab956e2493a2e3b14e4c3793"},
-    {file = "aerospike-19.3.0-cp314-cp314-win_amd64.whl", hash = "sha256:0686b9ad952ecfb748e4bdbfda60bfe388353b719ce8ee33682069ad78301eda"},
-    {file = "aerospike-19.3.0.tar.gz", hash = "sha256:d9f25a50f4944799b31a320fcd3a56846d3e5a9090b514ca73efd5a1eebcaf07"},
+    {file = "aerospike-20.0.0-cp310-cp310-macosx_15_0_arm64.whl", hash = "sha256:77acd3fc539952f70aa4ebcf99b6f182ccd1ca45a2c59d1c6f9e1b3abc6779ac"},
+    {file = "aerospike-20.0.0-cp310-cp310-macosx_15_0_x86_64.whl", hash = "sha256:fbaf336b16fea70dbfee887df6ffaed8f6377acbf569008bd1a9d679c2a6891f"},
+    {file = "aerospike-20.0.0-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:b6b391304e6c6804121491dc69047a051988fc680d96080643892a68b4c3845a"},
+    {file = "aerospike-20.0.0-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:e64a1ad6cf1c6a9766ddc6ee9e08b40261169551ed1f2153d15fa6294056e927"},
+    {file = "aerospike-20.0.0-cp310-cp310-win_amd64.whl", hash = "sha256:ee20c6a548f2c66af0acfd555be33a0f3e4237622f62150bc4c0f4c858552ceb"},
+    {file = "aerospike-20.0.0-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:e196e1c8ecb8e681a85b57b3f57b498656588df59b751d92281c966dfaa24cd5"},
+    {file = "aerospike-20.0.0-cp311-cp311-macosx_15_0_x86_64.whl", hash = "sha256:852c63e12dae83297efb6090d669f760d3e045da0a033064d3757b3ccf3756b3"},
+    {file = "aerospike-20.0.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:7273e5aadc1610707242a906826305bb8ee79c1aa44a5ae7c2dec435c64fe953"},
+    {file = "aerospike-20.0.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:6c9a9c54e21065b03d5e5cc8f9b42ddcb8c4fd28ab48918c5353c409459e17cd"},
+    {file = "aerospike-20.0.0-cp311-cp311-win_amd64.whl", hash = "sha256:08c40203d5a94b0660678b21ee3bd68fca0a8a3d0c1d40c66f6dcbb5203215cd"},
+    {file = "aerospike-20.0.0-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:089444efa16d391a8f9f61aeac53d36fdc3c8b09a2bef6c688583334ce3269f8"},
+    {file = "aerospike-20.0.0-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:dc82130ffee0939008a765ad25c0abe7792db499742e606f4f456dcc2f70d8de"},
+    {file = "aerospike-20.0.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:5c0f39ebd16a46da3c377bcd50a95b9e58d7387d96664d14b5c5a40998688c88"},
+    {file = "aerospike-20.0.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:32e44c823609e2aed199e463aafb0859471cdfa4744dd437fbe0326e81a7e6d5"},
+    {file = "aerospike-20.0.0-cp312-cp312-win_amd64.whl", hash = "sha256:295160729c03acd1e033329a85d234535e9828fbc55257bcd71c8ed62c0e16f8"},
+    {file = "aerospike-20.0.0-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:99f1057f540bbdccbc8c0f3ca965264ad84b4d75ec7a4121696b8f78446cdd36"},
+    {file = "aerospike-20.0.0-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:2205482e700d7abddcac72b3d9c94ff8b4097b264d20944854ecfd803109d9d7"},
+    {file = "aerospike-20.0.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:c4dda58a7f331204cf559b6610000e34f42b2cb1950f8e623c27c3e3d8d244ae"},
+    {file = "aerospike-20.0.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:57144c657b032b46744a025eb60be618bd9972cb74aee70dc5f655aaac0dd129"},
+    {file = "aerospike-20.0.0-cp313-cp313-win_amd64.whl", hash = "sha256:d2d71753666d7558f651b44f66b9ea7eb9fd3bfab92b7e10e49fef3e31910202"},
+    {file = "aerospike-20.0.0-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:3647afe56fbc390ba66c6a4f97ff083a3a615ce80f5b382e5fceeab4a4f1fdc5"},
+    {file = "aerospike-20.0.0-cp314-cp314-macosx_15_0_x86_64.whl", hash = "sha256:cd2fbd1f14975dc8c76b60b89e4c2b60d22a9451b77124ed45927bb544ab3715"},
+    {file = "aerospike-20.0.0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:352566e1299ccd4faf70bcb405782a43466a52abb38c70da39a805c50cb11d1a"},
+    {file = "aerospike-20.0.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:1d775b12a9f18e7516b320849d885d5870bbfd3563479f5891c45ef28567035f"},
+    {file = "aerospike-20.0.0-cp314-cp314-win_amd64.whl", hash = "sha256:2e33af05d17d8b5e6d52643427eac14946e6d946d6ccd8f2ab16560db4b45cb4"},
+    {file = "aerospike-20.0.0-cp315-cp315-macosx_15_0_arm64.whl", hash = "sha256:0762c964b45ec93a0d2389568b8dd1c3426504b2399f696e6829493a49b12aad"},
+    {file = "aerospike-20.0.0-cp315-cp315-macosx_15_0_x86_64.whl", hash = "sha256:6ef9d76673fdc3b0396f0567893681c36121999f293159081c75ba1d2858170d"},
+    {file = "aerospike-20.0.0-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:cb567d9248fae41b66a36549e895b4664bd68205461842cab24ef4b050a295db"},
+    {file = "aerospike-20.0.0-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:52a20a1b9ba2f6ee278c0380a3f89d18e931dc14d2c9ba2268bee08a368143be"},
+    {file = "aerospike-20.0.0-cp315-cp315-win_amd64.whl", hash = "sha256:bacb38ed81034082ff2129238c915e2da4cdfd33c6bd6e312239dcc60a9cc019"},
+    {file = "aerospike-20.0.0.tar.gz", hash = "sha256:a35d4505d5b4ea5c2050dc86ce5f2d254256c17a8ddaffb73e001644355139ea"},
 ]
 
 [[package]]
@@ -1147,4 +1152,4 @@ websocket = ["simple_websocket_server"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14"
-content-hash = "b155a2ea7a5542cb42fa73a9f146433661f7a5871f7b176968c154998c0fa2d9"
+content-hash = "060b9dd1f15dff2a32ba3842b741a319e9c546dfc9915202d0226286a2a660d8"
